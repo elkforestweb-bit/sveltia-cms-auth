@@ -1,3 +1,8 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
-compatibility_date = "2023-03-24"
+compatibility_date = "2026-11-11"
+# Keep the variables set in the Cloudflare dashboard (the GitHub client ID may be one).
+keep_vars = true
+
+[vars]
+ALLOWED_DOMAINS = "elkforest.com"
